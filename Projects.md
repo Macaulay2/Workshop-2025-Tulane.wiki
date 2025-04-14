@@ -13,6 +13,6 @@ Group leaders can edit this wiki page to provide a description and background fo
 ** Leader name(s) and affiliation **
 
 ## Lie Algebra Representations
-** Leader name(s) and affiliation **
+** Dave Swinarski (Fordham) **
 
 ## ??? (feel free to add) 
