@@ -4,7 +4,7 @@ Group leaders can edit this wiki page to provide a description and background fo
 ** Leader name(s) and affiliation **
 
 ## Invariant theory of tensors and auxiliary algebras 
-** Leader name(s) and affiliation **
+** Luke Oeding (Auburn) **
 
 ## Gaussian mixture models 
 ** Leader name(s) and affiliation **
