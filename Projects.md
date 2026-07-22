@@ -11,7 +11,7 @@ A few starting points are listed [here](https://github.com/Macaulay2/Workshop-20
 ** Julia Lindberg (Georgia Tech) **
 
 ## Rigidity Theory 
-** Daniel Bernstein, Tulane University  **
+** Daniel Bernstein (Tulane University) **
 
 ## Lie Algebra Representations
 ** Dave Swinarski (Fordham) **
